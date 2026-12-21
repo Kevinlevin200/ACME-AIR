@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hola · ACME AIR</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="dashboard">
+<main class="app">
+<header class="top"><img src="img/logo.png" alt="ACME AIR" class="logo"></header>
+<section class="sheet">
+
+<h1>Hola</h1>
+<p class="sub" id="resumen">¿Qué quieres hacer hoy?</p>
+<nav class="menu">
+  <a class="tile" href="buscar.html"><span>Buscar vuelos<small>Elige ruta y fecha</small></span></a>
+  <a class="tile" href="checkin.html"><span>Check-in<small>Confirma tus datos de viaje</small></span></a>
+  <a class="tile" href="mis-vuelos.html"><span>Mis vuelos<small id="cuenta">Tus pases de abordar</small></span></a>
+</nav>
+<div class="links"><button class="btn ghost" id="salir" type="button">Cerrar sesión</button></div>
+</section>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/app.js"></script>
+</body>
+</html>

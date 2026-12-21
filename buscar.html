@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buscar vuelos · ACME AIR</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="buscar">
+<main class="app">
+<header class="top"><img src="img/logo.png" alt="ACME AIR" class="logo"></header>
+<section class="sheet">
+<a class="back" href="dashboard.html">‹ Volver</a>
+<h1>Buscar vuelos</h1>
+<form>
+  <label class="check"><input type="checkbox" name="ida">Solo ida</label>
+  <label class="f">Origen<select name="origen" required></select></label>
+  <label class="f">Destino<select name="destino" required></select></label>
+  <label class="f">Fecha de salida<input type="date" name="salida" required></label>
+  <label class="f">Fecha de regreso<input type="date" name="regreso"></label>
+  <button class="btn">Buscar vuelos</button>
+</form>
+</section>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crear cuenta · ACME AIR</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="register">
+<main class="app">
+<header class="top"><img src="img/logo.png" alt="ACME AIR" class="logo"></header>
+<section class="sheet">
+<a class="back" href="index.html">‹ Volver</a>
+<h1>Crear cuenta</h1>
+<form>
+  <label class="f">Nombre completo<input name="nombre" autocomplete="name" required></label>
+  <label class="f">No. de identificación<input name="id" inputmode="numeric" required></label>
+  <label class="f">Correo<input type="email" name="email" autocomplete="email" required></label>
+  <label class="f">Teléfono<input type="tel" name="telefono" autocomplete="tel" required></label>
+  <label class="f">Ciudad
+    <select name="ciudad" required>
+      <option value="" disabled selected>Selecciona tu ciudad</option>
+      <option>Bogotá</option><option>Medellín</option><option>Cali</option><option>Barranquilla</option>
+    </select>
+  </label>
+  <label class="f">Contraseña<input type="password" name="clave" autocomplete="new-password" minlength="6" required></label>
+  <label class="f">Confirmar contraseña<input type="password" name="clave2" autocomplete="new-password" minlength="6" required></label>
+  <button class="btn">Crear cuenta</button>
+</form>
+</section>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/app.js"></script>
+</body>
+</html>
